@@ -1,7 +1,10 @@
 (() => {
-  "use strict";
   const cfg = window.PEPEPP_CONFIG || {};
-  const links = { uniswap: cfg.uniswapUrl, dex: cfg.dexscreenerUrl, etherscan: cfg.etherscanUrl };
+  const links = {
+    uniswap: cfg.uniswapUrl,
+    dex: cfg.dexscreenerUrl,
+    etherscan: cfg.etherscanUrl
+  };
   document.querySelectorAll("[data-link]").forEach((a) => {
     const url = links[a.getAttribute("data-link")];
     if (url) a.setAttribute("href", url);
@@ -12,6 +15,7 @@
   document.querySelectorAll("[data-social]").forEach((a) => {
     const url = socials[a.getAttribute("data-social")];
     if (url) { a.setAttribute("href", url); a.hidden = false; }
+    else { a.hidden = true; }
   });
 
   const toast = document.getElementById("toast");
@@ -50,4 +54,19 @@
     menu.hidden = true;
     menuBtn.setAttribute("aria-expanded", "false");
   }));
+
+  const reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+    reveals.forEach((el) => io.observe(el));
+  } else {
+    reveals.forEach((el) => el.classList.add("in"));
+  }
 })();
