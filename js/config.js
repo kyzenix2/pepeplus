@@ -1,8 +1,8 @@
 window.PEPEPP_CONFIG = {
-  ca: "0xae36b54c44c9d176e6b3f1c6a731b661484103ae",
-  uniswapUrl: "https://app.uniswap.org/swap?chain=ethereum&outputCurrency=0xae36b54c44c9d176e6b3f1c6a731b661484103ae",
-  dexscreenerUrl: "https://dexscreener.com/ethereum/0xe60665e5815bd35d8879d4f91cfcf92e9ead64cfa09b72e593074a2d3bc2cbba",
-  etherscanUrl: "https://etherscan.io/token/0xae36b54c44c9d176e6b3f1c6a731b661484103ae",
+  ca: "0x64e5e92c1f2db8ad59c5d27ba054b4713a6d720b",
+  uniswapUrl: "https://app.uniswap.org/swap?chain=ethereum&outputCurrency=0x64e5e92c1f2db8ad59c5d27ba054b4713a6d720b",
+  dexscreenerUrl: "https://dexscreener.com/ethereum/0x8f8d53c572865e6b6232b2466b8599901955dac7cac06d9ced5131043ef180f9",
+  etherscanUrl: "https://etherscan.io/token/0x64e5e92c1f2db8ad59c5d27ba054b4713a6d720b",
   xUrl: "https://x.com/pepeplusX",
   telegramUrl: ""
 };
